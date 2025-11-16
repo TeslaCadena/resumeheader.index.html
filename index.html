@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tesla Cadena - Marketing & Communications Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; background: #f9f9fc; }
+        .playfair { font-family: 'Playfair Display', serif; }
+        .display-font { font-family: 'Montserrat', sans-serif; letter-spacing: -0.01em; }
+
+        /* Timeline: circles and line exactly centered/aligned */
+        .timeline {
+            position: relative;
+            margin-left: 28px;
+            padding-left: 0;
+        }
+        .timeline:before {
+            content: "";
+            position: absolute;
+            left: 7px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #e0e7ff;
+            z-index: 0;
+            border-radius: 2px;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 50px;
+        }
+        .timeline-circle {
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 14px;
+            height: 14px;
+            background: #e0e7ff;
+            border-radius: 50%;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .timeline-circle-inner {
+            width: 6px;
+            height: 6px;
+            background: #3b82f6;
+            border-radius: 50%;
+        }
+        .timeline-content { margin-left: 32px; }
+        .award-highlight {
+            background: linear-gradient(90deg, #e0e7ff 0%, #c7d2fe 100%);
+            border-radius: 0.75rem;
+            padding: 1.25rem 1rem;
+            margin-bottom: 1.5rem;
+            border: 2px solid #6366f1;
+            box-shadow: 0 6px 18px -6px rgba(59, 130, 246, .1);
+        }
+        .award-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #4f46e5;
+            letter-spacing: 0.02em;
+        }
+        .award-year {
+            color: #6b7280;
+            font-weight: 600;
+            font-size: 1rem;
+            margin-left: 0.5rem;
+        }
+        .award-quote {
+            font-style: italic;
+            color: #555;
+            margin-top: 0.5rem;
+        }
+        .company-name {
+            font-size: 16px !important;
+        }
+        .education-timeline {
+            margin: 0;
+            padding: 0;
+            position: static;
+        }
+        .skill-category { transition: all 0.3s ease; }
+        .skill-category:hover { transform: translateY(-3px); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-[#f9f9fc]">
+
+    <!-- Resume Header -->
+    <section class="pt-8 pb-0 md:pt-12 md:pb-0 bg-[#f9f9fc]">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-xl md:text-2xl font-extrabold display-font mb-2 text-gray-800">
+                    Professional <span class="text-indigo-500">Resume</span>
+                </h1>
+            </div>
+            <!-- Reduce space under button to only 1rem (mt-4) -->
+            <div class="mt-4 flex justify-center space-x-4">
+                <a href="https://drive.google.com/file/d/1Wy9SUbjnPNNZ5pcn0DAWsUM2XQslYxqC/view?usp=sharing" target="_blank" rel="noopener" class="px-6 py-3 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 transition shadow-md flex items-center text-base font-medium">
+                    <i class="fas fa-download mr-2"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
